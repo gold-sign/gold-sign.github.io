@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-dot="white" data-scrim="blur" data-lay="wave">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>גולד | רועי גולדפדר, שפת סימנים, תמלול והנגשת תכנים</title>
+<meta name="description" content="תרגום לשפת הסימנים הישראלית, תמלול וכתוביות, והתאמת שיעורים, הרצאות והדרכות למגוון אוכלוסיות.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="גולד | רועי גולדפדר, שפת סימנים, תמלול והנגשת תכנים">
+<meta property="og:description" content="תרגום לשפת הסימנים הישראלית, תמלול וכתוביות, והתאמת שיעורים, הרצאות והדרכות למגוון אוכלוסיות.">
+<!-- אחרי העלייה לאוויר: להחליף לכתובת מלאה, למשל https://<הדומיין>/assets/og-image.jpg -->
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="הלוגו של גולד, רועי גולדפדר: שפת סימנים, תמלול, הנגשת תכנים">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EEF6F3">
+<link rel="icon" href="assets/logo-t.png">
+<link rel="preload" href="assets/fonts/rubik-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/rubik-hebrew.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/rubik-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('gold-still')==='1')document.documentElement.classList.add('still')}catch(_){}</script>
+<style>
+:root{--bg:#EEF6F3;--ink:#173F2E;--mute:#3B5E55;--acc:#1D5B4B;--wave1:#B9DDD2;--wave2:#CFE7E0;--gold:#B8892F;--gold-t:#8A6116;--line:#DCE6E1;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Rubik","Arial Hebrew",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:inherit}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ===== סמלים ===== */
+.oi{display:block;width:100%;height:100%;color:var(--acc);overflow:visible}
+
+/* ===== מסך ראשי ===== */
+.page{position:relative;min-height:100svh;display:grid;grid-template-rows:auto auto 1fr auto auto auto;grid-template-areas:"top" "intro" "stage" "cta" "dock" "meta";padding:max(18px,env(safe-area-inset-top)) 16px 0;overflow:clip;isolation:isolate}
+.intro{grid-area:intro;display:grid;justify-items:center;text-align:center;gap:2px;position:relative;z-index:3}
+.logo{width:clamp(118px,17svh,160px);height:auto;margin-bottom:2px}
+h1{font-weight:800;font-size:clamp(32px,9.4vw,44px);letter-spacing:-.01em}
+h1 .role{display:block;font-size:clamp(15px,4.2vw,18px);font-weight:600;color:var(--acc);letter-spacing:0;margin-top:6px}
+@keyframes draw{from{transform:scaleX(0)}}
+.tag{font-size:16px;color:var(--mute);max-width:32ch;margin-top:8px}
+/* שירותים: קו זהב עם שלוש תחנות */
+.svc{--dt:12px;list-style:none;margin:12px 0 0;padding:calc(var(--dt) + 8px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);width:min(340px,100%);position:relative}
+.svc::before{content:"";position:absolute;top:calc(var(--dt)/2 - .75px);inset-inline:16.667%;height:1.5px;background:var(--gold);transform-origin:right;animation:draw 1.4s .2s var(--ease) backwards}
+.svc li{position:relative;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink);white-space:nowrap}
+.svc li::before{content:"";position:absolute;top:calc(-1 * var(--dt) - 8px);left:50%;width:var(--dt);height:var(--dt);margin-left:calc(var(--dt)/-2);border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--gold)}
+
+.stage{--d:clamp(170px,calc((100svh - 578px)/1.2),min(66vw,320px));grid-area:stage;position:relative;display:grid;place-items:center;min-height:0;padding-block:calc(var(--d)*.2 + 6px) 14px;z-index:2}
+.orbit{position:relative;width:var(--d);aspect-ratio:1}
+.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ring .r{fill:none;stroke:var(--gold);stroke-width:.55;stroke-dasharray:64 12;transform-origin:50px 50px;animation:spin 60s linear infinite}
+.ring .o{transform-origin:50px 50px;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo{position:absolute;left:0;right:0;bottom:0;height:140%;pointer-events:none;
+  -webkit-mask-image:radial-gradient(circle closest-side at 50% 64.3%,#000 99%,transparent 100%),linear-gradient(#000,#000);
+  -webkit-mask-size:100% 100%,100% 64.3%;-webkit-mask-repeat:no-repeat;-webkit-mask-position:0 0,0 0;
+  mask-image:radial-gradient(circle closest-side at 50% 64.3%,#000 99%,transparent 100%),linear-gradient(#000,#000);
+  mask-size:100% 100%,100% 64.3%;mask-repeat:no-repeat;mask-position:0 0,0 0}
+.photo img{position:absolute;bottom:0;left:50%;width:72%;height:auto;transform:translateX(-50%);filter:drop-shadow(0 8px 14px rgba(10,40,30,.16))}
+
+.dots{position:absolute;inset:0;z-index:4}
+.dot{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;min-height:54px;padding:6px 18px 6px 7px;border-radius:99px;background:var(--acc);color:#fff;font:700 16.5px "Rubik",sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 10px 22px rgba(29,91,75,.34),0 0 0 2.5px #fff,0 0 0 4px var(--gold);transition:transform .25s var(--ease),box-shadow .25s}
+.dot::after{content:"";position:absolute;inset:-7px;border-radius:inherit;border:2px solid var(--gold);opacity:0;pointer-events:none;animation:halo 2.2s ease-out 2;animation-delay:calc(var(--n)*.12s + 1.3s)}
+@keyframes halo{0%{opacity:.9;transform:scale(.92)}100%{opacity:0;transform:scale(1.22)}}
+.dot .i{width:40px;height:40px;flex:none}
+.dot:hover{transform:translate(-50%,-50%) scale(1.05);box-shadow:0 14px 28px rgba(29,91,75,.4),0 0 0 2.5px #fff,0 0 0 4px var(--gold)}
+html[data-dot=white] .dot{background:#fff;color:var(--ink);box-shadow:0 8px 20px rgba(15,50,38,.18),0 0 0 2px var(--gold)}
+.dot:active{transform:translate(-50%,-50%) scale(.97)}
+.d1{left:88.3%;top:17.9%}  /* 40°  */
+.d2{left:11.7%;top:17.9%}  /* 140° */
+.d3{left:88.3%;top:82.1%}  /* 320° */
+.d4{left:11.7%;top:82.1%}  /* 220° */
+
+.cta{grid-area:cta;display:grid;justify-items:center;gap:10px;position:relative;z-index:3}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:99px;font:700 18px "Rubik",sans-serif;text-decoration:none;transition:transform .2s var(--ease),box-shadow .2s}
+.btn svg{width:24px;height:24px;flex:none}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--acc);color:#fff;box-shadow:0 10px 22px rgba(29,91,75,.28)}
+.btn-wa:hover{box-shadow:0 12px 28px rgba(29,91,75,.36)}
+.btn-line{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--gold)}
+.cta .btn-wa{width:min(100%,420px)}
+.cta .btn-line{display:none}
+.note{font-size:14.5px;color:var(--mute);text-align:center}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 6px;font-size:14.5px}
+.meta a,.meta button{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:var(--ink);font:500 14.5px "Rubik",sans-serif;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(184,137,47,.7);background:none;border:0;cursor:pointer}
+.meta span[aria-hidden]{color:var(--gold)}
+
+.waves{position:absolute;left:0;right:0;bottom:0;height:24svh;z-index:1;pointer-events:none;overflow:clip}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:wv 30s linear infinite}
+@keyframes wv{to{transform:translateX(-50%)}}
+@media (max-width:899px){ .waves .wl{display:none} }
+
+/* ===== טלפון: כרטיסיות בתחתית במקום נקודות על העיגול ===== */
+.dock{grid-area:dock;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px -6px 0;padding-bottom:max(12px,env(safe-area-inset-bottom));position:relative;z-index:3}
+.dk{display:grid;justify-items:center;align-content:start;gap:6px;padding:4px 2px;border-radius:16px;color:var(--ink);font:700 14.5px/1.15 "Rubik",sans-serif;text-align:center;text-decoration:none;text-wrap:balance}
+.dk .i{width:66px;height:66px;color:var(--acc);filter:drop-shadow(0 6px 10px rgba(15,50,38,.18));transition:transform .25s var(--ease)}
+.dk:hover .i{transform:translateY(-3px)}
+.dk:active .i{transform:scale(.94)}
+@media (max-width:899px){ .dots{display:none} }
+@media (max-width:360px){ .dk{font-size:13px} .dk .i{width:56px;height:56px} }
+@media (max-width:899px) and (max-height:780px){ .dock{margin-top:6px} .dk .i{width:58px;height:58px} }
+
+.page>.meta{position:relative;z-index:3}
+.page>.meta.m-below{grid-area:meta;padding:6px 0 max(6px,env(safe-area-inset-bottom))}
+
+/* ===== מחשב ===== */
+@media (min-width:900px){
+  .page{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:". stage" "intro stage" "cta stage" ". stage";column-gap:4vw;padding:40px max(5vw,32px)}
+  .intro{justify-items:start;text-align:start;align-self:end}
+  .logo{width:clamp(190px,23vh,250px);margin-bottom:10px}
+  h1{font-size:clamp(54px,5.4vw,82px)}
+  h1 .role{font-size:clamp(19px,1.6vw,24px);margin-top:12px}
+  .tag{font-size:clamp(18px,1.45vw,22px);max-width:30ch;margin-top:14px}
+  .svc{--dt:14px;width:min(470px,100%);margin-top:22px}
+  .svc li{font-size:clamp(16px,1.3vw,19px)}
+  .cta{justify-items:start;align-self:start;margin-top:28px;gap:14px}
+  .cta .row{display:flex;flex-wrap:wrap;gap:12px}
+  .cta .btn-wa{width:auto}
+  .cta .btn-line{display:inline-flex}
+  .note,.meta{text-align:start;justify-content:flex-start}
+  .meta{margin-inline-start:-8px}
+  .stage{--d:min(38vw,60vh,560px);padding:calc(var(--d)*.2) 0 0}
+  .dot{min-height:64px;font-size:19px;padding:7px 24px 7px 8px;gap:11px}
+  .dot .i{width:50px;height:50px}
+  .waves{height:17vh}
+  .dock{display:none}
+}
+@media (max-width:899px){ .cta .row{display:contents} }
+@media (max-width:899px){ .tag{display:none} }
+@media (max-width:899px) and (max-height:700px){ .logo{width:100px} }
+@media (max-width:370px){ .dot{font-size:15px;padding-inline-end:13px;min-height:50px} .dot .i{width:34px;height:34px} .svc li{font-size:13.5px} }
+
+/* ===== חלוניות ===== */
+.scrim{position:fixed;inset:0;background:rgba(10,32,24,.34);opacity:0;pointer-events:none;transition:opacity .35s;z-index:20}
+.scrim.on{opacity:1;pointer-events:auto}
+html[data-scrim=blur] .scrim{background:rgba(238,246,243,.35);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.panel{background:#fff;color:var(--ink)}
+html.js .panel{position:fixed;z-index:30;left:0;right:0;bottom:0;max-height:88svh;overflow:auto;overscroll-behavior:contain;border-radius:28px 28px 0 0;box-shadow:0 -10px 40px rgba(10,40,30,.18);transform:translateY(104%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
+html.js .panel.open{transform:none;visibility:visible;transition:transform .45s var(--ease),visibility 0s}
+html.js .panel::before{content:"";position:sticky;display:block;top:8px;margin:8px auto -12px;width:44px;height:5px;border-radius:9px;background:#D3DED8;z-index:3}
+@media (min-width:900px){
+  /* במחשב: החלונית נכנסת מימין, מעל הטקסט, והעיגול עם ארבע הנקודות נשאר גלוי ופעיל */
+  html.js .panel{top:0;left:auto;width:min(560px,46vw);max-height:none;border-radius:30px 0 0 30px;box-shadow:-12px 0 40px rgba(10,40,30,.16);transform:translateX(104%)}
+  html.js .panel::before{display:none}
+  html.js .panel.swap{transition:none}
+  .scrim{display:none}
+  .intro,.cta{transition:opacity .35s,visibility 0s}
+  .page.side .intro,.page.side .cta{opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+  .dot[aria-expanded=true],html[data-dot=white] .dot[aria-expanded=true]{background:var(--acc);color:#fff;box-shadow:0 10px 22px rgba(29,91,75,.34),0 0 0 2.5px #fff,0 0 0 4px var(--gold)}
+  .dot[aria-expanded=true] .oi{color:var(--acc)}
+}
+html:not(.js) .panel{max-width:720px;margin:24px auto;border-radius:24px}
+html:not(.js) .panel .x{display:none}
+
+.ph{position:sticky;top:0;z-index:2;background:#fff;display:flex;align-items:center;gap:14px;padding:22px 22px 16px}
+.ph::after{content:"";position:absolute;bottom:0;right:22px;left:22px;height:1.5px;background:linear-gradient(to left,var(--gold),rgba(184,137,47,.12))}
+.ph .i{width:52px;height:52px;flex:none}
+html[data-lay=wave] .ph{position:relative;flex-direction:column;background:var(--bg);padding:30px 22px 40px;text-align:center;gap:8px}
+html[data-lay=wave] .ph .i{width:80px;height:80px}
+html[data-lay=wave] .ph h2{font-size:clamp(24px,2.2vw,28px)}
+html[data-lay=wave] .ph .x{position:absolute;top:16px;left:16px;background:#fff}
+html[data-lay=wave] .ph::after{left:0;right:0;bottom:-1px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 26' preserveAspectRatio='none'%3E%3Cpath d='M0 14 C60 2 120 26 200 14 S340 2 400 14 L400 26 L0 26Z' fill='%23fff'/%3E%3Cpath d='M0 14 C60 2 120 26 200 14 S340 2 400 14' fill='none' stroke='%23B8892F' stroke-width='1.4'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+html[data-lay=wave] .lead:first-child{text-align:center}
+.ph h2{flex:1;font-size:clamp(22px,2vw,26px);font-weight:800}
+.x{width:46px;height:46px;flex:none;border-radius:50%;border:0;background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.x:hover{background:#DDEEE8}
+.x svg{width:20px;height:20px}
+.pb{padding:16px 22px 28px;display:grid;gap:14px}
+.lead{font-size:16.5px;color:var(--mute)}
+.sub{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--gold-t);margin-top:6px}
+.sub::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--bg);border-radius:18px;padding:14px 13px 15px;display:grid;gap:9px;align-content:start;text-decoration:none;color:var(--ink);position:relative}
+.tile .i{width:48px;height:48px}
+.tile h3{font-size:16.5px;font-weight:700;line-height:1.25}
+.tile p{font-size:14.5px;color:var(--mute);line-height:1.45;margin-top:2px}
+.tiles > .tile:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:48px 1fr;align-items:center;column-gap:13px}
+a.tile{box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s,transform .2s var(--ease)}
+a.tile:hover{box-shadow:inset 0 0 0 1.5px var(--gold)}
+a.tile:active{transform:scale(.98)}
+a.tile .go{position:absolute;top:14px;left:14px;width:18px;height:18px;color:var(--gold-t)}
+.tiles.sm .tile{padding:12px}
+.tiles.sm .tile .i{width:40px;height:40px}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stats div{background:#fff;border-radius:16px;padding:12px 6px;box-shadow:inset 0 0 0 1.5px #E3ECE8}
+.stats b{display:block;font-size:24px;font-weight:800;color:var(--acc);line-height:1.1}
+.stats span{font-size:13.5px;color:var(--mute);line-height:1.3;display:block;margin-top:4px}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:relative}
+.steps::before{content:"";position:absolute;top:17px;right:16%;left:16%;height:1.5px;background:var(--gold);opacity:.7}
+.steps li{display:grid;justify-items:center;text-align:center;gap:6px;font-size:14.5px;line-height:1.35;position:relative}
+.steps li b{width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px var(--gold);display:grid;place-items:center;color:var(--gold-t);font-weight:800}
+
+.pcta{display:grid;gap:8px;margin-top:6px}
+.pcta .btn{width:100%}
+.small{font-size:14.5px;color:var(--mute);text-align:center}
+.small a{color:var(--ink);text-underline-offset:4px;text-decoration-color:rgba(184,137,47,.7)}
+
+
+/* ===== תנועה ===== */
+html.still *,html.still *::before{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="ofr" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#B8892F" stroke-width="1.2" stroke-dasharray="52 14" transform="rotate(-20 24 24)"/><circle cx="3.6" cy="31.5" r="2" fill="#B8892F"/><circle cx="44.4" cy="16.5" r="2" fill="#B8892F"/></symbol>
+    <symbol id="g-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v6M11 10V4a1.5 1.5 0 0 1 3 0v6M14 10V5a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-.5A5.5 5.5 0 0 1 5 16.5V12a1.5 1.5 0 0 1 3 0"/></g></symbol>
+    <symbol id="g-cc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M10.5 10.3a2 2 0 1 0 0 3.4M16.5 10.3a2 2 0 1 0 0 3.4"/></g></symbol>
+    <symbol id="g-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5zM12 6v13.5"/></g></symbol>
+    <symbol id="g-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v5"/></g></symbol>
+    <symbol id="g-school" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10l8-5 8 5v10M9 20v-5h6v5M3 20h18"/><circle cx="12" cy="10.5" r="1.5"/></g></symbol>
+    <symbol id="g-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+    <symbol id="g-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 20h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></g></symbol>
+    <symbol id="g-board" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v11H3zM12 15v3M8 21l4-3 4 3M7 9h6M7 12h4"/></g></symbol>
+    <symbol id="g-org" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3M3 21h18"/></g></symbol>
+    <symbol id="g-ppl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 19c1-3 3.2-4.6 6-4.6s5 1.6 6 4.6M15 15.2c2.6-.4 4.6 1 5.4 3.6"/></g></symbol>
+    <symbol id="g-me" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 3.8-5.4 7-5.4s5.8 1.8 7 5.4"/></g></symbol>
+    <symbol id="g-msg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9.5h8M8 12.5h5"/></g></symbol>
+    <symbol id="g-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2z" stroke-width="1.3"/></g></symbol>
+    <symbol id="g-ph" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></g></symbol>
+    <symbol id="g-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+    <symbol id="g-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></g></symbol>
+    <symbol id="g-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-2 7 5-2.5 5 2.5-2-7M10 9l1.5 1.5 3-3"/></g></symbol>
+    <symbol id="g-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+    <symbol id="g-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></g></symbol>
+    <symbol id="g-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="2.3"/><path d="M5.8 16.2c.7-1.6 1.9-2.4 3.2-2.4s2.5.8 3.2 2.4M14.5 10h4M14.5 13.5h3"/></g></symbol>
+    <symbol id="g-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></g></symbol>
+    <symbol id="g-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><circle cx="16.5" cy="16.5" r="3.5"/></g></symbol>
+    <symbol id="g-target2" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></g></symbol>
+    <symbol id="g-out" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8L8 16M9 8h7v7"/></g></symbol>
+    <symbol id="g-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></g></symbol>
+  </defs>
+</svg>
+
+<div class="page" id="page">
+  <header class="intro">
+    <img class="logo" src="assets/logo-t.png" alt="גולד" width="480" height="442">
+    <h1>רועי גולדפדר<span class="role">מתורגמן לשפת הסימנים · מחנך</span></h1>
+    <ul class="svc" aria-label="השירותים">
+      <li>שפת סימנים</li>
+      <li>תמלול</li>
+      <li>הנגשת תכנים</li>
+    </ul>
+    <p class="tag">שיעורים, הרצאות והדרכות נגישים, בשפת סימנים ובכתוביות.</p>
+  </header>
+
+  <main class="stage" id="main">
+    <div class="orbit">
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><radialGradient id="disc" cx="50%" cy="42%" r="60%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDEEE8"/></radialGradient></defs>
+        <circle cx="50" cy="50" r="45.5" fill="url(#disc)"/>
+        <circle class="r" cx="50" cy="50" r="48.5"/>
+        <g class="o"><circle cx="1.5" cy="50" r="1.9" fill="#B8892F"/><circle cx="98.5" cy="50" r="1.9" fill="#B8892F"/></g>
+      </svg>
+      <div class="photo"><img src="assets/roee-cutout.png" alt="רועי גולדפדר מסמן בשפת הסימנים" width="498" height="820"></div>
+      <nav class="dots" aria-label="מידע נוסף">
+        <a class="dot d1" style="--n:0" href="#p-services" data-open aria-controls="p-services" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><span class="lb">שירותים</span></a>
+        <a class="dot d2" style="--n:1" href="#p-about" data-open aria-controls="p-about" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-me" x="12" y="12" width="24" height="24"/></svg><span class="lb">עליי</span></a>
+        <a class="dot d3" style="--n:2" href="#p-who" data-open aria-controls="p-who" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ppl" x="12" y="12" width="24" height="24"/></svg><span class="lb">למי</span></a>
+        <a class="dot d4" style="--n:3" href="#p-contact" data-open aria-controls="p-contact" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><span class="lb">צרו קשר</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="cta">
+    <div class="row">
+      <a class="btn btn-wa" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg>דברו איתי בוואטסאפ<span class="sr"> (נפתח בחלון חדש)</span></a>
+      <a class="btn btn-line" href="mailto:roee4482@gmail.com"><svg aria-hidden="true"><use href="#g-mail"/></svg><span class="ltr">roee4482@gmail.com</span></a>
+    </div>
+    <p class="note">אפשר לכתוב, ואפשר לשלוח הודעת וידאו בשפת סימנים.</p>
+    <div class="meta">
+      <a href="mailto:roee4482@gmail.com" class="m-mail">מייל</a><span aria-hidden="true" class="m-mail">·</span>
+      <a href="accessibility.html">הצהרת נגישות</a><span aria-hidden="true">·</span>
+      <button type="button" id="still" aria-pressed="false">עצירת תנועה</button>
+    </div>
+  </footer>
+
+  <nav class="dock" aria-label="מידע נוסף">
+    <a class="dk" href="#p-services" data-open aria-controls="p-services" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><span class="lb">שירותים</span></a>
+    <a class="dk" href="#p-about" data-open aria-controls="p-about" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-me" x="12" y="12" width="24" height="24"/></svg><span class="lb">עליי</span></a>
+    <a class="dk" href="#p-who" data-open aria-controls="p-who" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ppl" x="12" y="12" width="24" height="24"/></svg><span class="lb">למי</span></a>
+    <a class="dk" href="#p-contact" data-open aria-controls="p-contact" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><span class="lb">צרו קשר</span></a>
+  </nav>
+
+  <div class="waves" aria-hidden="true"><svg viewBox="0 0 800 100" preserveAspectRatio="none"><path d="M0 38 C100 14 200 62 300 38 S500 14 600 38 S800 62 800 38 L800 100 L0 100Z" fill="#B9DDD2" opacity=".75"/><path d="M0 58 C100 38 200 78 300 58 S500 38 600 58 S800 78 800 58 L800 100 L0 100Z" fill="#CFE7E0"/><path d="M0 48 C100 28 200 68 300 48 S500 28 600 48 S800 68 800 48" fill="none" class="wl" stroke="#B8892F" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+
+<!-- ===== שירותים ===== -->
+<section class="panel" id="p-services" role="dialog" aria-modal="true" aria-labelledby="t-services">
+  <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><h2 id="t-services">מה אני עושה</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
+  <div class="pb">
+    <p class="lead">שלושה שירותים ומטרה אחת: שכל הקהל יבין וישתתף.</p>
+    <div class="tiles">
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><div><h3>תרגום לשפת הסימנים</h3><p>לשפת הסימנים הישראלית, בהרצאות, בשיעורים, בקורסים ובהדרכות.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-cc" x="12" y="12" width="24" height="24"/></svg><div><h3>תמלול וכתוביות</h3><p>תמלול של מה שנאמר, וכתוביות לסרטונים ולשיעורים מוקלטים.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-book" x="12" y="12" width="24" height="24"/></svg><div><h3>התאמת תכנים חינוכיים</h3><p>התאמה והנגשה של חומרי לימוד והדרכה, כדי שלומדים עם צרכים שונים יוכלו להבין ולהשתתף.</p></div></div>
+    </div>
+    <h3 class="sub">איך מתחילים</h3>
+    <ol class="steps">
+      <li><b class="ltr">1</b>שולחים הודעה, בוואטסאפ או במייל</li>
+      <li><b class="ltr">2</b>מספרים במה מדובר ומי הקהל</li>
+      <li><b class="ltr">3</b>מקבלים הצעת מחיר מותאמת</li>
+    </ol>
+    <div class="pcta"><a class="btn btn-wa" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg>לקבלת הצעת מחיר<span class="sr"> בוואטסאפ, נפתח בחלון חדש</span></a></div>
+  </div>
+</section>
+
+<!-- ===== עליי ===== -->
+<section class="panel" id="p-about" role="dialog" aria-modal="true" aria-labelledby="t-about">
+  <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-me" x="12" y="12" width="24" height="24"/></svg><h2 id="t-about">נעים להכיר, אני רועי</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
+  <div class="pb">
+    <p class="lead">אני מחנך, מדריך ומתורגמן לשפת הסימנים. כל עבודה שלי מתחילה באותה שאלה: מי האדם שמולי, ומה הוא צריך כדי להבין, להשתתף ולהרגיש שייך.</p>
+    <div class="stats">
+      <div><b class="ltr">+10</b><span>שנים בחינוך ובהדרכה</span></div>
+      <div><b class="ltr">+7</b><span>שנים של שפת סימנים</span></div>
+      <div><b class="ltr">2026</b><span>מתורגמנות, בר-אילן</span></div>
+    </div>
+    <h3 class="sub">הדרך שלי</h3>
+    <div class="tiles">
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-cap" x="12" y="12" width="24" height="24"/></svg><div><h3>תואר במכללת אורנים</h3><p>חינוך מיוחד וחינוך בלתי פורמלי.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-school" x="12" y="12" width="24" height="24"/></svg><div><h3>מחנך בחינוך המיוחד</h3><p>בכיתה של תלמידים על הרצף האוטיסטי.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><div><h3><span class="ltr">+7</span> שנים של שפת סימנים</h3><p>התחלתי ללמוד באופן עצמאי, ולא הפסקתי.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-award" x="12" y="12" width="24" height="24"/></svg><div><h3>לימודי מתורגמנות</h3><p>סיימתי באוניברסיטת בר-אילן, <span class="ltr">2026</span>.</p></div></div>
+    </div>
+    <h3 class="sub">מה מנחה אותי</h3>
+    <div class="tiles sm">
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-eye" x="12" y="12" width="24" height="24"/></svg><div><h3>רואה את האדם</h3><p>מקשיב לצרכים לפני שמציע פתרון.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-scale" x="12" y="12" width="24" height="24"/></svg><div><h3>צדק והוגנות</h3><p>בלי אפליה ובלי יחס לא שוויוני.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-shield" x="12" y="12" width="24" height="24"/></svg><div><h3>אתיקה</h3><p>עבודה אמינה, בכבוד ובשמירה על פרטיות.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-target" x="12" y="12" width="24" height="24"/></svg><div><h3>קפדנות ושקדנות</h3><p>דיוק בפרטים הקטנים, עד שהתוצאה נכונה.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== למי ===== -->
+<section class="panel" id="p-who" role="dialog" aria-modal="true" aria-labelledby="t-who">
+  <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ppl" x="12" y="12" width="24" height="24"/></svg><h2 id="t-who">למי זה מתאים</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
+  <div class="pb">
+    <p class="lead">גם למי שמזמין את השירות, וגם למי שזקוק לו.</p>
+    <h3 class="sub">מעבירים שיעור, הרצאה או הדרכה?</h3>
+    <div class="tiles">
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-board" x="12" y="12" width="24" height="24"/></svg><div><h3>מרצים ומדריכים</h3><p>שכל הקהל יבין את ההרצאה.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-school" x="12" y="12" width="24" height="24"/></svg><div><h3>בתי ספר ומוסדות לימוד</h3><p>שיעורים ואירועים נגישים לכל תלמיד.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-org" x="12" y="12" width="24" height="24"/></svg><div><h3>ארגונים</h3><p>הדרכות, כנסים וימי עיון.</p></div></div>
+    </div>
+    <p class="lead">ספרו לי מי הקהל שלכם, ונבנה יחד את ההנגשה שמתאימה לו.</p>
+    <div class="pcta"><a class="btn btn-wa" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg>לקבלת הצעת מחיר<span class="sr"> בוואטסאפ, נפתח בחלון חדש</span></a></div>
+    <h3 class="sub">חירשים או כבדי שמיעה, ומחפשים מתורגמן?</h3>
+    <div class="tiles">
+      <a class="tile" href="https://wa.me/972547291440" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-video" x="12" y="12" width="24" height="24"/></svg><div><h3>פנו אליי ישירות</h3><p>בכתב או בהודעת וידאו בשפת סימנים.</p></div><svg class="go" aria-hidden="true"><use href="#g-out"/></svg><span class="sr"> (וואטסאפ, נפתח בחלון חדש)</span></a>
+      <a class="tile" href="https://malachisrael.org/cards/%D7%A8%D7%95%D7%A2%D7%99-%D7%92%D7%95%D7%9C%D7%93%D7%A4%D7%93%D7%A8/" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-card" x="12" y="12" width="24" height="24"/></svg><div><h3>אני גם במלא"ח</h3><p>הפרופיל שלי באתר מלא"ח.</p></div><svg class="go" aria-hidden="true"><use href="#g-out"/></svg><span class="sr"> (אתר חיצוני, נפתח בחלון חדש)</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== צרו קשר ===== -->
+<section class="panel" id="p-contact" role="dialog" aria-modal="true" aria-labelledby="t-contact">
+  <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><h2 id="t-contact">בואו נדבר</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
+  <div class="pb">
+    <p class="lead">ספרו לי על השיעור, ההרצאה או ההדרכה, ונבנה יחד הצעת מחיר. אפשר גם בשפת סימנים.</p>
+    <div class="tiles">
+      <a class="tile" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-wa" x="12" y="12" width="24" height="24"/></svg><div><h3>וואטסאפ</h3><p>הכי מהיר. אפשר גם הודעה קולית.</p></div><span class="sr"> (נפתח בחלון חדש)</span></a>
+      <a class="tile" href="tel:+972547291440"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ph" x="12" y="12" width="24" height="24"/></svg><div><h3>שיחה</h3><p class="ltr">054-7291440</p></div></a>
+      <a class="tile" href="https://wa.me/972547291440" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-video" x="12" y="12" width="24" height="24"/></svg><div><h3>וידאו בשפת סימנים</h3><p>שלחו בוואטסאפ, ואחזור אליכם.</p></div><span class="sr"> (נפתח בחלון חדש)</span></a>
+      <a class="tile" href="https://malachisrael.org/cards/%D7%A8%D7%95%D7%A2%D7%99-%D7%92%D7%95%D7%9C%D7%93%D7%A4%D7%93%D7%A8/" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-card" x="12" y="12" width="24" height="24"/></svg><div><h3>הפרופיל שלי במלא"ח</h3><p>לחירשים וכבדי שמיעה שמזמינים דרך מלא"ח.</p></div><svg class="go" aria-hidden="true"><use href="#g-out"/></svg><span class="sr"> (אתר חיצוני, נפתח בחלון חדש)</span></a>
+      <a class="tile" href="mailto:roee4482@gmail.com"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-mail" x="12" y="12" width="24" height="24"/></svg><div><h3>מייל</h3><p class="ltr">roee4482@gmail.com</p></div></a>
+    </div>
+    <p class="small"><a href="accessibility.html">הצהרת נגישות</a></p>
+  </div>
+</section>
+
+<script>
+(function(){
+  var page=document.getElementById('page'), scrim=document.getElementById('scrim');
+  var cur=null, opener=null, wide=matchMedia('(min-width:900px)');
+  var side=[document.querySelector('.intro'),document.querySelector('.cta')];
+  var FOC='a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])';
+  function open(id,from){
+    var p=document.getElementById(id); if(!p) return;
+    if(cur===p && wide.matches){ close(); return; }
+    var swap=!!cur && wide.matches;
+    if(swap){ cur.classList.add('swap'); p.classList.add('swap'); }
+    if(cur) close(false);
+    cur=p; opener=from||null;
+    p.classList.add('open');
+    if(wide.matches){
+      // לא חוסמים את העיגול: רק הטקסט שמתחת לחלונית לא זמין
+      p.setAttribute('aria-modal','false');
+      page.classList.add('side'); side.forEach(function(el){ el.inert=true; });
+      if(opener) opener.setAttribute('aria-expanded','true');
+    } else {
+      p.setAttribute('aria-modal','true');
+      scrim.classList.add('on'); page.inert=true; page.setAttribute('aria-hidden','true');
+    }
+    if(swap) requestAnimationFrame(function(){ requestAnimationFrame(function(){ document.querySelectorAll('.panel.swap').forEach(function(x){x.classList.remove('swap')}); }); });
+    p.scrollTop=0;
+    setTimeout(function(){ p.querySelector('.x').focus({preventScroll:true}); },30);
+  }
+  function close(ret){
+    if(!cur) return;
+    cur.classList.remove('open'); scrim.classList.remove('on');
+    page.inert=false; page.removeAttribute('aria-hidden');
+    page.classList.remove('side'); side.forEach(function(el){ el.inert=false; });
+    document.querySelectorAll('[data-open][aria-expanded]').forEach(function(d){ d.removeAttribute('aria-expanded'); });
+    var o=opener; cur=null; opener=null;
+    if(ret!==false && o) o.focus({preventScroll:true});
+    if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-open]');
+    if(a){ e.preventDefault(); open(a.getAttribute('aria-controls'),a); return; }
+    if(e.target.closest('[data-close]')) { close(); return; }
+    // במחשב: לחיצה מחוץ לחלונית סוגרת אותה
+    if(cur && wide.matches && !cur.contains(e.target)) close(false);
+  });
+  scrim.addEventListener('click',function(){ close(); });
+  document.addEventListener('keydown',function(e){
+    if(!cur) return;
+    if(e.key==='Escape'){ e.preventDefault(); close(); return; }
+    if(e.key==='Tab' && !wide.matches){
+      var f=[].filter.call(cur.querySelectorAll(FOC),function(el){return el.offsetParent!==null});
+      if(!f.length) return;
+      var first=f[0], last=f[f.length-1];
+      if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+      else if(!cur.contains(document.activeElement)){ e.preventDefault(); first.focus(); }
+    }
+  });
+  // קישור ישיר, למשל index.html#p-about
+  if(/^#p-/.test(location.hash)){ var d=[].filter.call(document.querySelectorAll('[aria-controls="'+location.hash.slice(1)+'"]'),function(el){return el.offsetParent!==null})[0]; if(d) open(location.hash.slice(1),d); }
+
+  var root=document.documentElement;
+  // שורת מייל · נגישות · עצירת תנועה: בטלפון מתחת לסמלים, במחשב ליד הכפתורים
+  var meta=document.querySelector('.meta'), ctaEl=document.querySelector('.cta'), pg=document.getElementById('page'), mq=matchMedia('(max-width:899px)');
+  function placeMeta(){
+    if(!mq.matches){ meta.classList.remove('m-below'); if(meta.parentNode!==ctaEl) ctaEl.appendChild(meta); return; }
+    meta.classList.add('m-below');
+    if(meta.parentNode!==pg) pg.insertBefore(meta, document.querySelector('.waves'));
+  }
+  if(mq.addEventListener) mq.addEventListener('change',placeMeta);
+  addEventListener('resize',placeMeta);
+  placeMeta();
+  try{localStorage.removeItem('gold-opt')}catch(_){}
+
+  var st=document.getElementById('still');
+  function setStill(on){ root.classList.toggle('still',on); st.setAttribute('aria-pressed',String(on)); st.textContent=on?'הפעלת תנועה':'עצירת תנועה'; try{localStorage.setItem('gold-still',on?'1':'0')}catch(_){} }
+  setStill(root.classList.contains('still'));
+  st.addEventListener('click',function(){ setStill(!root.classList.contains('still')); });
+})();
+</script>
+</body>
+</html>
