@@ -206,6 +206,29 @@ a.tile .go{position:absolute;top:14px;left:14px;width:18px;height:18px;color:var
 .steps li{display:grid;justify-items:center;text-align:center;gap:6px;font-size:14.5px;line-height:1.35;position:relative}
 .steps li b{width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1.5px var(--gold);display:grid;place-items:center;color:var(--gold-t);font-weight:800}
 
+.lf{background:var(--bg);border-radius:18px;padding:16px 15px 18px;display:grid;gap:12px}
+.lf h3{font-size:17.5px;font-weight:700;line-height:1.3}
+.fld{display:grid;gap:5px}
+.fld label{font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:9px}
+.fld .fi{width:36px;height:36px;flex:none}
+.fld .hint{padding-inline-start:45px}
+.fld .opt{font-weight:400;color:var(--mute);font-size:14px}
+.fld .hint{font-size:14px;color:var(--mute);margin-top:-2px}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;border:2px solid #C9D8D1;border-radius:12px;background:#fff;color:var(--ink);font:16px/1.4 "Rubik",sans-serif;padding:11px 13px}
+.fld textarea{min-height:96px;resize:vertical}
+.fld select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23173F2E' stroke-width='2'/%3E%3C/svg%3E") no-repeat left 14px center;padding-left:38px}
+.fld input:focus-visible,.fld select:focus-visible,.fld textarea:focus-visible{outline:3px solid var(--acc);outline-offset:1px;border-color:var(--acc)}
+.fld [aria-invalid="true"]{border-color:#B3261E}
+.ferr{font-size:14px;color:#B3261E;font-weight:700}
+.ferr:empty{display:none}
+.lf .btn{width:100%;border:0;cursor:pointer}
+.lf .btn[disabled]{opacity:.7;cursor:wait}
+.fnote{font-size:13.5px;color:var(--mute);text-align:center}
+.fmsg{border-radius:12px;padding:12px 14px;font-weight:700;font-size:15.5px}
+.fmsg:empty{display:none}
+.fmsg.ok{background:#fff;box-shadow:inset 0 0 0 2px var(--acc);color:var(--acc)}
+.fmsg.bad{background:#fff;box-shadow:inset 0 0 0 2px #B3261E;color:#8C1D18}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .pcta{display:grid;gap:8px;margin-top:6px}
 .pcta .btn{width:100%}
 .small{font-size:14.5px;color:var(--mute);text-align:center}
@@ -383,6 +406,20 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
   <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><h2 id="t-contact">בואו נדבר</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
   <div class="pb">
     <p class="lead">ספרו לי על השיעור, ההרצאה או ההדרכה, ונבנה יחד הצעת מחיר. אפשר גם בשפת סימנים.</p>
+    <form class="lf" id="lead-form" novalidate>
+      <h3 id="lf-title">השאירו פרטים ואחזור אליכם</h3>
+      <input type="hidden" name="access_key" value="80fdc9cf-e050-4a9f-9476-19c8ffa3c00d">
+      <input type="hidden" name="subject" value="פנייה חדשה מהאתר gold-sign.co.il">
+      <input type="hidden" name="from_name" value="אתר גולד">
+      <div class="hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
+      <div class="fld"><label for="lf-name"><svg class="oi fi" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-me" x="12" y="12" width="24" height="24"/></svg><span>שם</span></label><input id="lf-name" name="name" type="text" autocomplete="name" required aria-describedby="lf-name-e"><span class="ferr" id="lf-name-e"></span></div>
+      <div class="fld"><label for="lf-contact"><svg class="oi fi" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ph" x="12" y="12" width="24" height="24"/></svg><span>טלפון או מייל</span></label><span class="hint" id="lf-contact-h">איך נוח לכם שאחזור אליכם</span><input id="lf-contact" name="contact" type="text" required aria-describedby="lf-contact-h lf-contact-e"><span class="ferr" id="lf-contact-e"></span></div>
+      <div class="fld"><label for="lf-svc"><svg class="oi fi" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><span>במה אפשר לעזור? <span class="opt">(רשות)</span></span></label><select id="lf-svc" name="service"><option value="">בחירה</option><option>תרגום לשפת הסימנים</option><option>תמלול וכתוביות</option><option>התאמת תכנים חינוכיים</option><option>ארגון וניהול תכנים</option><option>ליווי בשימוש ב-AI</option><option>משהו אחר</option></select></div>
+      <div class="fld"><label for="lf-msg"><svg class="oi fi" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><span>ספרו בקצרה <span class="opt">(רשות)</span></span></label><textarea id="lf-msg" name="message" rows="3"></textarea></div>
+      <button type="submit" class="btn btn-wa">שליחה</button>
+      <div class="fmsg" id="lf-status" role="status" aria-live="polite"></div>
+      <p class="fnote">הפרטים ישמשו רק כדי לחזור אליכם, ולא יועברו לאף גורם אחר.</p>
+    </form>
     <div class="tiles">
       <a class="tile" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-wa" x="12" y="12" width="24" height="24"/></svg><div><h3>וואטסאפ</h3><p>הכי מהיר. אפשר גם הודעה קולית.</p></div><span class="sr"> (נפתח בחלון חדש)</span></a>
       <a class="tile" href="tel:+972547291440"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ph" x="12" y="12" width="24" height="24"/></svg><div><h3>שיחה</h3><p class="ltr">054-7291440</p></div></a>
@@ -399,7 +436,7 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
   var page=document.getElementById('page'), scrim=document.getElementById('scrim');
   var cur=null, opener=null, wide=matchMedia('(min-width:900px)');
   var side=[document.querySelector('.intro'),document.querySelector('.cta')];
-  var FOC='a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])';
+  var FOC='a[href],button:not([disabled]),input:not([type=hidden]):not([tabindex="-1"]),select,textarea,[tabindex]:not([tabindex="-1"])';
   function open(id,from){
     var p=document.getElementById(id); if(!p) return;
     if(cur===p && wide.matches){ close(); return; }
@@ -467,6 +504,35 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
   placeMeta();
   try{localStorage.removeItem('gold-opt')}catch(_){}
 
+
+  // טופס השארת פרטים (Web3Forms)
+  var lf=document.getElementById('lead-form');
+  if(lf){
+    var stt=document.getElementById('lf-status'), btn=lf.querySelector('button[type=submit]');
+    function setErr(inp,msg){ var e=document.getElementById(inp.id+'-e'); e.textContent=msg; inp.setAttribute('aria-invalid',msg?'true':'false'); }
+    function check(){
+      var n=lf.elements.name, c=lf.elements.contact, ok=true, first=null;
+      var nv=n.value.trim(), cv=c.value.trim();
+      setErr(n, nv?'':'נא לכתוב שם.'); if(!nv){ok=false;first=first||n;}
+      var isMail=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cv), isTel=(cv.replace(/\D/g,'').length>=9);
+      var cm=!cv?'נא לכתוב טלפון או מייל.':(!isMail&&!isTel?'נא לבדוק את הטלפון או המייל.':'');
+      setErr(c,cm); if(cm){ok=false;first=first||c;}
+      if(first) first.focus();
+      return ok;
+    }
+    lf.addEventListener('submit',function(e){
+      e.preventDefault(); stt.className='fmsg'; stt.textContent='';
+      if(!check()) return;
+      var data=Object.fromEntries(new FormData(lf));
+      if(/@/.test(data.contact)) data.email=data.contact.trim(); else data.phone=data.contact.trim();
+      btn.disabled=true; btn.textContent='שולח...';
+      fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+        .then(function(r){return r.json().catch(function(){return {};}).then(function(j){ if(!r.ok||!j.success) throw 0; });})
+        .then(function(){ lf.reset(); stt.className='fmsg ok'; stt.textContent='תודה! הפנייה התקבלה, ואחזור אליכם בהקדם.'; })
+        .catch(function(){ stt.className='fmsg bad'; stt.innerHTML='משהו לא עבד. אפשר לנסות שוב, או <a href="https://wa.me/972547291440" target="_blank" rel="noopener">לכתוב לי בוואטסאפ</a>.'; })
+        .then(function(){ btn.disabled=false; btn.textContent='שליחה'; });
+    });
+  }
   var st=document.getElementById('still');
   function setStill(on){ root.classList.toggle('still',on); st.setAttribute('aria-pressed',String(on)); st.textContent=on?'הפעלת תנועה':'עצירת תנועה'; try{localStorage.setItem('gold-still',on?'1':'0')}catch(_){} }
   setStill(root.classList.contains('still'));
