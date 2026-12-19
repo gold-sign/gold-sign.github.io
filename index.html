@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>גולד | רועי גולדפדר, שפת סימנים, תמלול והנגשת תכנים</title>
+<title>גולד | רועי גולדפדר: נגישות, תקשורת, חינוך ותוכן</title>
 <meta name="description" content="רועי גולדפדר (גולד): תרגום לשפת הסימנים הישראלית, תמלול וכתוביות, התאמת תכנים חינוכיים, ארגון תכנים וליווי בשימוש ב-AI. שיעורים, הרצאות והדרכות נגישים לכולם.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
 <meta name="author" content="רועי גולדפדר">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="סיכום האתר לסוכני AI">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="גולד | רועי גולדפדר, שפת סימנים, תמלול והנגשת תכנים">
-<meta property="og:description" content="תרגום לשפת הסימנים הישראלית, תמלול וכתוביות, והתאמת שיעורים, הרצאות והדרכות למגוון אוכלוסיות.">
+<meta property="og:title" content="גולד | רועי גולדפדר: נגישות, תקשורת, חינוך ותוכן">
+<meta property="og:description" content="תרגום לשפת הסימנים, תמלול וכתוביות, התאמת תכנים חינוכיים, ארגון תכנים וליווי בשימוש ב-AI.">
 <link rel="canonical" href="https://gold-sign.co.il/">
 <meta name="google-site-verification" content="rbLv02QOvlKdcOPlwqRiHR9wVmaHRuk5dW7xQOXYaIQ">
 <meta property="og:url" content="https://gold-sign.co.il/">
-<meta property="og:image" content="https://gold-sign.co.il/assets/og-image.jpg?v=2">
+<meta property="og:image" content="https://gold-sign.co.il/assets/og-image.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="הלוגו של גולד, רועי גולדפדר: שפת סימנים, תמלול, הנגשת תכנים">
+<meta property="og:image:alt" content="הלוגו של גולד, רועי גולדפדר: נגישות, תקשורת, חינוך, תוכן">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#EEF6F3">
 <link rel="icon" href="assets/icon-192.png" sizes="192x192">
@@ -65,7 +65,7 @@
    "name": "גולד | רועי גולדפדר",
    "url": "https://gold-sign.co.il/",
    "logo": "https://gold-sign.co.il/assets/icon-512.png",
-   "image": "https://gold-sign.co.il/assets/og-image.jpg",
+   "image": "https://gold-sign.co.il/assets/og-image.jpg?v=3",
    "description": "תרגום לשפת הסימנים הישראלית, תמלול וכתוביות, התאמת תכנים חינוכיים, ארגון תכנים וליווי בשימוש ב-AI.",
    "telephone": "+972-54-729-1440",
    "email": "roee4482@gmail.com",
@@ -170,7 +170,7 @@
 @font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/rubik-hebrew.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
 @font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/rubik-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 </style>
-<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('gold-still')==='1')document.documentElement.classList.add('still')}catch(_){}</script>
+<script>document.documentElement.classList.add('js');try{if(window.top!==window.self)document.documentElement.classList.add('framed')}catch(_){document.documentElement.classList.add('framed')}try{if(localStorage.getItem('gold-still')==='1')document.documentElement.classList.add('still')}catch(_){}</script>
 <style>
 :root{--bg:#EEF6F3;--ink:#173F2E;--mute:#3B5E55;--acc:#1D5B4B;--wave1:#B9DDD2;--wave2:#CFE7E0;--gold:#B8892F;--gold-t:#8A6116;--line:#DCE6E1;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;min-width:0}
@@ -189,6 +189,7 @@ a{color:inherit}
 
 /* ===== מסך ראשי ===== */
 .page{position:relative;min-height:100svh;display:grid;grid-template-rows:auto auto 1fr auto auto auto;grid-template-areas:"top" "intro" "stage" "cta" "dock" "meta";padding:max(18px,env(safe-area-inset-top)) 16px 0;overflow:clip;isolation:isolate}
+html.framed .page{padding-top:max(76px,env(safe-area-inset-top))}
 .intro{grid-area:intro;display:grid;justify-items:center;text-align:center;gap:2px;position:relative;z-index:3}
 .logo{width:clamp(118px,17svh,160px);height:auto;margin-bottom:2px}
 h1{font-weight:800;font-size:clamp(32px,9.4vw,44px);letter-spacing:-.01em}
@@ -196,8 +197,8 @@ h1 .role{display:block;font-size:clamp(15px,4.2vw,18px);font-weight:600;color:va
 @keyframes draw{from{transform:scaleX(0)}}
 .tag{font-size:16px;color:var(--mute);max-width:32ch;margin-top:8px}
 /* שירותים: קו זהב עם שלוש תחנות */
-.svc{--dt:12px;list-style:none;margin:12px 0 0;padding:calc(var(--dt) + 8px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);width:min(340px,100%);position:relative}
-.svc::before{content:"";position:absolute;top:calc(var(--dt)/2 - .75px);inset-inline:16.667%;height:1.5px;background:var(--gold);transform-origin:right;animation:draw 1.4s .2s var(--ease) backwards}
+.svc{--dt:12px;list-style:none;margin:12px 0 0;padding:calc(var(--dt) + 8px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);width:min(340px,100%);position:relative}
+.svc::before{content:"";position:absolute;top:calc(var(--dt)/2 - .75px);inset-inline:12.5%;height:1.5px;background:var(--gold);transform-origin:right;animation:draw 1.4s .2s var(--ease) backwards}
 .svc li{position:relative;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink);white-space:nowrap}
 .svc li::before{content:"";position:absolute;top:calc(-1 * var(--dt) - 8px);left:50%;width:var(--dt);height:var(--dt);margin-left:calc(var(--dt)/-2);border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--gold)}
 
@@ -291,6 +292,11 @@ html[data-dot=white] .dot{background:#fff;color:var(--ink);box-shadow:0 8px 20px
 .scrim.on{opacity:1;pointer-events:auto}
 html[data-scrim=blur] .scrim{background:rgba(238,246,243,.35);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
 .panel{background:#fff;color:var(--ink)}
+html[data-lay=wave] .panel{background:linear-gradient(var(--bg) 50%,#fff 50%)}
+html[data-lay=wave] .pb{background:#fff}
+html.js .panel.drag{transition:none!important;will-change:transform}
+html.js .scrim.drag{transition:none!important}
+@media (max-width:899px){html.js .panel{overscroll-behavior-y:none}}
 html.js .panel{position:fixed;z-index:30;left:0;right:0;bottom:0;max-height:88svh;overflow:auto;overflow-x:hidden;overscroll-behavior:contain;border-radius:28px 28px 0 0;box-shadow:0 -10px 40px rgba(10,40,30,.18);transform:translateY(104%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
 html.js .panel.open{transform:none;visibility:visible;transition:transform .45s var(--ease),visibility 0s}
 html.js .panel::before{content:"";position:sticky;display:block;top:8px;margin:8px auto -12px;width:44px;height:5px;border-radius:9px;background:#D3DED8;z-index:3}
@@ -344,6 +350,15 @@ a.tile .go{position:absolute;top:14px;left:14px;width:18px;height:18px;color:var
 .stats b{display:block;font-size:24px;font-weight:800;color:var(--acc);line-height:1.1}
 .stats span{font-size:13.5px;color:var(--mute);line-height:1.3;display:block;margin-top:4px}
 
+.facts{display:grid;gap:8px}
+.facts details{background:var(--bg);border-radius:14px}
+.facts summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;font-weight:700;font-size:15.5px;min-height:44px;border-radius:14px}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--gold-t);border-bottom:2px solid var(--gold-t);transform:rotate(45deg);transition:transform .2s;flex:none;margin-top:-4px}
+.facts details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.facts summary:focus-visible{outline:2px solid var(--gold-t);outline-offset:2px}
+.facts ul{margin:0;padding:0 14px 13px;list-style:none;display:grid;gap:6px;font-size:14.5px;line-height:1.5;color:var(--mute)}
+.facts b{color:var(--ink);font-weight:700}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:relative}
 .steps::before{content:"";position:absolute;top:17px;right:16%;left:16%;height:1.5px;background:var(--gold);opacity:.7}
 .steps li{display:grid;justify-items:center;text-align:center;gap:6px;font-size:14.5px;line-height:1.35;position:relative}
@@ -455,11 +470,12 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
     <img class="logo" src="assets/logo-t.png" alt="גולד" width="480" height="442">
     <h1>רועי גולדפדר<span class="role">מתורגמן לשפת הסימנים · מחנך</span></h1>
     <ul class="svc" aria-label="השירותים">
-      <li>שפת סימנים</li>
-      <li>תמלול</li>
-      <li>הנגשת תכנים</li>
+      <li>נגישות</li>
+      <li>תקשורת</li>
+      <li>חינוך</li>
+      <li>תוכן</li>
     </ul>
-    <p class="tag">שיעורים, הרצאות והדרכות נגישים, בשפת סימנים ובכתוביות.</p>
+    <p class="tag">עוזר לאנשים ולארגונים שתכנים יהיו ברורים, נגישים ונוחים יותר.</p>
   </header>
 
   <main class="stage" id="main">
@@ -530,7 +546,39 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-cc" x="12" y="12" width="24" height="24"/></svg><div><h3>תמלול וכתוביות</h3><p>תמלול של מה שנאמר, וכתוביות לסרטונים ולשיעורים מוקלטים.</p></div></div>
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-book" x="12" y="12" width="24" height="24"/></svg><div><h3>התאמת תכנים חינוכיים</h3><p>התאמה והנגשה של חומרי לימוד והדרכה, כדי שלומדים עם צרכים שונים יוכלו להבין ולהשתתף.</p></div></div>
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-grid" x="12" y="12" width="24" height="24"/></svg><div><h3>ארגון וניהול תכנים</h3><p>סידור חומרים, קבצים ומאגרים כך שקל למצוא אותם ולעבוד איתם, גם בעזרת <span class="ltr">AI</span>.</p></div></div>
-      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-spark" x="12" y="12" width="24" height="24"/></svg><div><h3>ליווי בשימוש ב-<span class="ltr">AI</span></h3><p>עזרה בשימוש יומיומי בכלים כמו <span class="ltr">ChatGPT</span> <span style="white-space:nowrap">ו-<span class="ltr">Claude</span>:</span> לכתוב, לסכם, לתכנן ולחסוך זמן. גם בניית כלים דיגיטליים פשוטים בעזרת <span class="ltr">AI</span>.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-spark" x="12" y="12" width="24" height="24"/></svg><div><h3>ליווי בשימוש ב-<span class="ltr">AI</span></h3><p>עזרה בשימוש יומיומי בכלים כמו <span class="ltr">ChatGPT</span> <span style="white-space:nowrap">ו-<span class="ltr">Claude</span>:</span> לכתוב, לסכם ולתכנן בקלות יותר. גם בניית כלים דיגיטליים פשוטים בעזרת <span class="ltr">AI</span>.</p></div></div>
+    </div>
+    <h3 class="sub">מה חשוב לדעת</h3>
+    <div class="facts">
+      <details><summary><span>תרגום לשפת הסימנים</span></summary><ul>
+        <li><b>איך:</b> פרונטלית או בזום.</li>
+        <li><b>איפה:</b> פרונטלית, בעיקר באזור חיפה.</li>
+        <li><b>מתי להזמין:</b> לרוב לפחות יומיים מראש. זה תלוי בתרגום עצמו.</li>
+        <li><b>מה עוזר לי:</b> לדעת מראש למה התרגום נדרש, ומה הנושא הכללי.</li>
+      </ul></details>
+      <details><summary><span>תמלול וכתוביות</span></summary><ul>
+        <li><b>שפות:</b> עברית ואנגלית, וגם סרטונים בשפת סימנים.</li>
+        <li><b>מה מקבלים:</b> סרטון מוכן עם כתוביות. מתקנים עד שאתם מרוצים.</li>
+        <li><b>כמה זמן:</b> בין 2 ל-10 ימי עסקים, לפי אורך הסרטון.</li>
+      </ul></details>
+      <details><summary><span>התאמת תכנים חינוכיים</span></summary><ul>
+        <li><b>מה זה:</b> התאמה של תוכן חינוכי, הרצאה או חומר אחר לקהל היעד.</li>
+        <li><b>מה צריך ממך:</b> את התוכן עצמו, ומי הקהל שהוא מיועד לו.</li>
+      </ul></details>
+      <details><summary><span>ארגון וניהול תכנים</span></summary><ul>
+        <li><b>איך:</b> קודם מגדירים יחד את המטרה שבשבילה צריך את הסידור. פרונטלית או מרחוק.</li>
+        <li><b>כמה זמן:</b> תלוי בהיקף התכנים ובכמה מקומות הם מפוזרים.</li>
+        <li><b>מה צריך ממך:</b> הסבר על המטרה של הסידור, והעדפות אישיות לאיך לסדר ולארגן.</li>
+      </ul></details>
+      <details><summary><span>ליווי בשימוש ב-<span class="ltr">AI</span></span></summary><ul>
+        <li><b>איך:</b> פרונטלית או מרחוק.</li>
+        <li><b>כמה:</b> פגישה אחת או ליווי מתמשך.</li>
+        <li>מה מתאים לכם, נחליט יחד בשיחה.</li>
+      </ul></details>
+      <details><summary><span>איך נקבע המחיר</span></summary><ul>
+        <li>לפי ההיקף, מספר השעות וסוג העבודה או האירוע.</li>
+        <li>אחרי שתספרו לי במה מדובר, תקבלו הצעת מחיר מסודרת.</li>
+      </ul></details>
     </div>
     <h3 class="sub">איך מתחילים</h3>
     <ol class="steps">
@@ -576,11 +624,15 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
     <p class="lead">גם למי שמזמין את השירות, וגם למי שזקוק לו.</p>
     <h3 class="sub">מעבירים שיעור, הרצאה או הדרכה?</h3>
     <div class="tiles">
-      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-board" x="12" y="12" width="24" height="24"/></svg><div><h3>מרצים ומדריכים</h3><p>שכל הקהל יבין את ההרצאה.</p></div></div>
-      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-school" x="12" y="12" width="24" height="24"/></svg><div><h3>בתי ספר ומוסדות לימוד</h3><p>שיעורים ואירועים נגישים לכל תלמיד.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-board" x="12" y="12" width="24" height="24"/></svg><div><h3>מרצים ומדריכים</h3><p>כדי שיותר אנשים בקהל יוכלו להבין ולהשתתף.</p></div></div>
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-school" x="12" y="12" width="24" height="24"/></svg><div><h3>בתי ספר ומוסדות לימוד</h3><p>שיעורים ואירועים נגישים יותר לתלמידים.</p></div></div>
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-org" x="12" y="12" width="24" height="24"/></svg><div><h3>ארגונים</h3><p>הדרכות, כנסים וימי עיון.</p></div></div>
     </div>
-    <p class="lead">ספרו לי מי הקהל שלכם, ונבנה יחד את ההנגשה שמתאימה לו.</p>
+    <h3 class="sub"><span>רוצים לסדר תכנים או לעבוד עם <span class="ltr">AI</span>?</span></h3>
+    <div class="tiles">
+      <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-grid" x="12" y="12" width="24" height="24"/></svg><div><h3>צוותים, מורים ואנשים פרטיים</h3><p>סידור חומרים וקבצים, ועזרה בשימוש בכלי <span class="ltr">AI</span> בעבודה היומיומית.</p></div></div>
+    </div>
+    <p class="lead">ספרו לי מה אתם צריכים ומי הקהל, ונבנה יחד את מה שמתאים לכם.</p>
     <div class="pcta"><a class="btn btn-wa" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg>לקבלת הצעת מחיר<span class="sr"> בוואטסאפ, נפתח בחלון חדש</span></a></div>
     <h3 class="sub">חירשים או כבדי שמיעה, ומחפשים מתורגמן?</h3>
     <div class="tiles">
@@ -594,7 +646,7 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
 <section class="panel" id="p-contact" role="dialog" aria-modal="true" aria-labelledby="t-contact">
   <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><h2 id="t-contact">בואו נדבר</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
   <div class="pb">
-    <p class="lead">ספרו לי על השיעור, ההרצאה או ההדרכה, ונבנה יחד הצעת מחיר. אפשר גם בשפת סימנים.</p>
+    <p class="lead">ספרו לי במה מדובר, ונבנה יחד הצעת מחיר. אפשר גם בשפת סימנים.</p>
     <form class="lf" id="lead-form" novalidate>
       <h3 id="lf-title">השאירו פרטים ואחזור אליכם</h3>
       <input type="hidden" name="access_key" value="80fdc9cf-e050-4a9f-9476-19c8ffa3c00d">
@@ -665,6 +717,43 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
     if(cur && wide.matches && !cur.contains(e.target) && !e.target.closest('#vdlg')) close(false);
   });
   scrim.addEventListener('click',function(){ close(); });
+  // בטלפון: גרירה למטה סוגרת את החלונית. החלונית עוקבת אחרי האצבע 1:1
+  var y0=null, dy=0, lastY=0, lastT=0, vel=0, dragging=false, fromHead=false;
+  document.querySelectorAll('.panel').forEach(function(p){
+    p.addEventListener('touchstart',function(e){
+      y0=null; dragging=false;
+      if(wide.matches || p!==cur || e.touches.length>1) return;
+      // מהכותרת: תמיד אפשר לגרור. מהתוכן: רק כשהחלונית בראש הגלילה
+      fromHead=!!e.target.closest('.ph');
+      if(!fromHead && p.scrollTop>0) return;
+      if(e.target.closest('input,textarea,select,video')) return;
+      y0=lastY=e.touches[0].clientY; lastT=performance.now(); dy=0; vel=0;
+    },{passive:true});
+    p.addEventListener('touchmove',function(e){
+      if(y0===null) return;
+      var y=e.touches[0].clientY, d=y-y0, now=performance.now();
+      if(!dragging){
+        if(d<0 && !fromHead){ y0=null; return; }
+        if(Math.abs(d)<4) { if(fromHead) e.preventDefault(); return; }
+        if(d<0){ y0=null; return; }
+        dragging=true; p.classList.add('drag'); scrim.classList.add('drag');
+      }
+      e.preventDefault();
+      dy=Math.max(0,d);
+      vel=(y-lastY)/Math.max(1,now-lastT); lastY=y; lastT=now;
+      p.style.transform='translate3d(0,'+dy+'px,0)';
+      scrim.style.opacity=String(Math.max(0,1-dy/(p.offsetHeight||600)));
+    },{passive:false});
+    function end(){
+      if(y0===null) return; y0=null;
+      if(!dragging) return; dragging=false;
+      p.classList.remove('drag'); scrim.classList.remove('drag');
+      p.style.transform=''; scrim.style.opacity='';
+      if(dy>Math.min(140,p.offsetHeight*0.25) || vel>0.6) close();
+      dy=0;
+    }
+    p.addEventListener('touchend',end); p.addEventListener('touchcancel',end);
+  });
   document.addEventListener('keydown',function(e){
     if(!cur || document.getElementById('vdlg').open) return;
     if(e.key==='Escape'){ e.preventDefault(); close(); return; }
