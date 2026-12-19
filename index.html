@@ -58,7 +58,7 @@ h1 .role{display:block;font-size:clamp(15px,4.2vw,18px);font-weight:600;color:va
 .svc li{position:relative;text-align:center;font-weight:700;font-size:15px;line-height:1.3;color:var(--ink);white-space:nowrap}
 .svc li::before{content:"";position:absolute;top:calc(-1 * var(--dt) - 8px);left:50%;width:var(--dt);height:var(--dt);margin-left:calc(var(--dt)/-2);border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--gold)}
 
-.stage{--d:clamp(170px,calc((100svh - 578px)/1.2),min(66vw,320px));grid-area:stage;position:relative;display:grid;place-items:center;min-height:0;padding-block:calc(var(--d)*.2 + 6px) 14px;z-index:2}
+.stage{--d:clamp(170px,calc((100svh - 600px)/1.2),min(66vw,320px));grid-area:stage;position:relative;display:grid;place-items:center;min-height:0;padding-block:calc(var(--d)*.2 + 6px) 36px;z-index:2}
 .orbit{position:relative;width:var(--d);aspect-ratio:1}
 .ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .ring .r{fill:none;stroke:var(--gold);stroke-width:.55;stroke-dasharray:64 12;transform-origin:50px 50px;animation:spin 60s linear infinite}
@@ -235,6 +235,36 @@ a.tile .go{position:absolute;top:14px;left:14px;width:18px;height:18px;color:var
 .small a{color:var(--ink);text-underline-offset:4px;text-decoration-color:rgba(184,137,47,.7)}
 
 
+/* ===== סרטון ===== */
+.vbtn{position:absolute;left:50%;top:100%;transform:translate(-50%,-50%);z-index:4;display:inline-flex;align-items:center;gap:9px;min-height:48px;padding-block:6px;padding-inline:7px 18px;border:0;border-radius:99px;background:#fff;color:var(--ink);font:700 16px "Rubik",sans-serif;white-space:nowrap;cursor:pointer;box-shadow:0 8px 20px rgba(15,50,38,.18),0 0 0 2px var(--gold);transition:transform .25s var(--ease),box-shadow .25s}
+.vbtn:hover{transform:translate(-50%,calc(-50% - 2px));box-shadow:0 12px 26px rgba(15,50,38,.24),0 0 0 2px var(--gold)}
+.vbtn .pi{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;flex:none}
+.vbtn .pi svg{width:15px;height:15px;margin-left:2px}
+.vbtn .vd{font-weight:500;color:var(--mute)}
+@media (min-width:900px){ .vbtn{min-height:56px;font-size:18px;padding-inline:8px 22px} .vbtn .pi{width:42px;height:42px} .vbtn .pi svg{width:18px;height:18px} }
+html:not(.js) [data-video]{display:none}
+.vcard{display:block;width:100%;margin:2px 0 20px;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-align:start;cursor:pointer;border-radius:18px}
+.vcard .vim{position:relative;display:block;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1.5px var(--line),0 8px 20px rgba(15,50,38,.10)}
+.vcard img{display:block;width:100%;height:auto}
+.vcard .vpl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--acc);color:#fff;box-shadow:0 0 0 3px #fff,0 0 0 4.5px var(--gold),0 10px 22px rgba(0,0,0,.25);transition:transform .25s var(--ease)}
+.vcard:hover .vpl{transform:translate(-50%,-50%) scale(1.06)}
+.vcard .vpl svg{width:26px;height:26px;margin-left:3px}
+.vcard .vcap{display:block;margin-top:9px;font-weight:700;font-size:16px}
+.vcard .vcap span{font-weight:400;color:var(--mute)}
+.vdlg{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:transparent;color:#fff;overflow:hidden}
+.vdlg[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.vdlg::backdrop{background:rgba(8,28,20,.9)}
+.vbar{display:flex;justify-content:flex-end;padding:max(14px,env(safe-area-inset-top)) 16px 10px}
+.vskip{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:0;border-radius:99px;background:#fff;color:var(--ink);font:700 17px "Rubik",sans-serif;cursor:pointer;box-shadow:0 0 0 2px var(--gold)}
+.vskip svg{width:20px;height:20px}
+.vbox{position:relative;display:grid;place-items:center;min-height:0;padding:0 16px max(16px,env(safe-area-inset-bottom))}
+.vbox video{display:block;width:min(100%,1120px,calc((100dvh - 110px) * 16 / 9));aspect-ratio:16/9;height:auto;border-radius:16px;background:#000}
+.vdlg.tall .vbox video{width:min(100%,calc((100dvh - 100px) * 9 / 16));aspect-ratio:9/16}
+.vend{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;gap:12px;width:min(340px,82%);padding:24px 20px;border-radius:22px;background:#fff;color:var(--ink);text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.vend[hidden]{display:none}
+.vend p{font-size:20px;font-weight:700}
+.vend .btn{width:100%;border:0;cursor:pointer}
+
 /* ===== תנועה ===== */
 html.still *,html.still *::before{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){
@@ -263,6 +293,7 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
     <symbol id="g-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2z" stroke-width="1.3"/></g></symbol>
     <symbol id="g-ph" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></g></symbol>
     <symbol id="g-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+    <symbol id="g-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></symbol>
     <symbol id="g-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 10.5l6-3v9l-6-3"/></g></symbol>
     <symbol id="g-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-2 7 5-2.5 5 2.5-2-7M10 9l1.5 1.5 3-3"/></g></symbol>
     <symbol id="g-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
@@ -303,6 +334,7 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
         <a class="dot d3" style="--n:2" href="#p-who" data-open aria-controls="p-who" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-ppl" x="12" y="12" width="24" height="24"/></svg><span class="lb">למי</span></a>
         <a class="dot d4" style="--n:3" href="#p-contact" data-open aria-controls="p-contact" aria-haspopup="dialog"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-msg" x="12" y="12" width="24" height="24"/></svg><span class="lb">צרו קשר</span></a>
       </nav>
+      <button type="button" class="vbtn" data-video><span class="pi"><svg aria-hidden="true"><use href="#g-play"/></svg></span>צפו בסרטון<span class="vd">· 40 שניות</span></button>
     </div>
   </main>
 
@@ -331,11 +363,25 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
 
 <div class="scrim" id="scrim"></div>
 
+<!-- ===== נגן סרטון ===== -->
+<dialog class="vdlg" id="vdlg" aria-labelledby="vdlg-t">
+  <div class="vbar"><h2 id="vdlg-t" class="sr">סרטון היכרות, 40 שניות</h2><button type="button" class="vskip" data-vclose>דילוג לאתר<svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
+  <div class="vbox">
+    <video id="vplayer" controls playsinline preload="none"></video>
+    <div class="vend" id="vend" hidden>
+      <p>רוצים לדבר על זה?</p>
+      <a class="btn btn-wa" href="https://wa.me/972547291440?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg>דברו איתי בוואטסאפ<span class="sr"> (נפתח בחלון חדש)</span></a>
+      <button type="button" class="btn btn-line" data-vreplay>צפייה חוזרת</button>
+    </div>
+  </div>
+</dialog>
+
 <!-- ===== שירותים ===== -->
 <section class="panel" id="p-services" role="dialog" aria-modal="true" aria-labelledby="t-services">
   <div class="ph"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><h2 id="t-services">מה אני עושה</h2><button type="button" class="x" data-close aria-label="סגירה"><svg aria-hidden="true"><use href="#g-x"/></svg></button></div>
   <div class="pb">
     <p class="lead">מטרה אחת: שתכנים יהיו ברורים, נגישים ונוחים לכולם.</p>
+    <button type="button" class="vcard" data-video><span class="vim"><img src="assets/video/poster-16x9.jpg" alt="" width="960" height="540" loading="lazy"><span class="vpl"><svg aria-hidden="true"><use href="#g-play"/></svg></span></span><span class="vcap">צפו בסרטון <span>· 40 שניות, עם כתוביות על המסך</span></span></button>
     <div class="tiles">
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-hand" x="12" y="12" width="24" height="24"/></svg><div><h3>תרגום לשפת הסימנים</h3><p>לשפת הסימנים הישראלית, בהרצאות, בשיעורים, בקורסים ובהדרכות.</p></div></div>
       <div class="tile"><svg class="oi i" viewBox="0 0 48 48" aria-hidden="true"><use href="#ofr"/><use href="#g-cc" x="12" y="12" width="24" height="24"/></svg><div><h3>תמלול וכתוביות</h3><p>תמלול של מה שנאמר, וכתוביות לסרטונים ולשיעורים מוקלטים.</p></div></div>
@@ -473,11 +519,11 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
     if(a){ e.preventDefault(); open(a.getAttribute('aria-controls'),a); return; }
     if(e.target.closest('[data-close]')) { close(); return; }
     // במחשב: לחיצה מחוץ לחלונית סוגרת אותה
-    if(cur && wide.matches && !cur.contains(e.target)) close(false);
+    if(cur && wide.matches && !cur.contains(e.target) && !e.target.closest('#vdlg')) close(false);
   });
   scrim.addEventListener('click',function(){ close(); });
   document.addEventListener('keydown',function(e){
-    if(!cur) return;
+    if(!cur || document.getElementById('vdlg').open) return;
     if(e.key==='Escape'){ e.preventDefault(); close(); return; }
     if(e.key==='Tab' && !wide.matches){
       var f=[].filter.call(cur.querySelectorAll(FOC),function(el){return el.offsetParent!==null});
@@ -504,6 +550,30 @@ html.still *,html.still *::before{animation:none!important;transition:none!impor
   placeMeta();
   try{localStorage.removeItem('gold-opt')}catch(_){}
 
+
+  // סרטון: לרוחב במחשב, לאורך בטלפון. נטען רק בלחיצה
+  var vd=document.getElementById('vdlg'), vp=document.getElementById('vplayer'), vend=document.getElementById('vend'), vFrom=null;
+  var tallMq=matchMedia('(orientation:portrait) and (max-width:899px)');
+  if(vd && vd.showModal){
+    function vOpen(from){
+      vFrom=from; var t=tallMq.matches, k=t?'9x16':'16x9', src='assets/video/gold-'+k+'.mp4';
+      vd.classList.toggle('tall',t);
+      if(vp.getAttribute('src')!==src){ vp.poster='assets/video/poster-'+k+'.jpg'; vp.src=src; }
+      vend.hidden=true; vd.showModal();
+      try{ vp.currentTime=0; }catch(_){}
+      var pr=vp.play(); if(pr && pr.catch) pr.catch(function(){});
+    }
+    document.addEventListener('click',function(e){
+      var b=e.target.closest('[data-video]'); if(b){ e.preventDefault(); vOpen(b); return; }
+      if(e.target.closest('[data-vclose]')){ vd.close(); return; }
+      if(e.target.closest('[data-vreplay]')){ vend.hidden=true; vp.currentTime=0; vp.play(); vp.focus(); return; }
+      if(e.target===vd || e.target.classList.contains('vbox')) vd.close();
+    });
+    vd.addEventListener('close',function(){ vp.pause(); if(vFrom) vFrom.focus({preventScroll:true}); });
+    vp.addEventListener('ended',function(){ vend.hidden=false; vend.querySelector('.btn-wa').focus(); });
+  } else {
+    document.querySelectorAll('[data-video]').forEach(function(b){ b.hidden=true; });
+  }
 
   // טופס השארת פרטים (Web3Forms)
   var lf=document.getElementById('lead-form');
